@@ -14,6 +14,6 @@ Our recipe agent aims to generate 3 recipes based on ingredients input by a user
 - Samskruthi Nellutla
 - Adelisa Pelinkovic
 
-# Aknowledgements
+# Acknowledgements
 - Dr. Volkan Atalay
 - Similar Conceptual Agent: https://www.supercook.com/#/desktop
