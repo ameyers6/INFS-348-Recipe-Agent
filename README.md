@@ -8,12 +8,12 @@ Our recipe agent aims to generate 3 recipes based on ingredients input by a user
 - Gradio is utilized as our user interface. As indicated within the code file, the link (https://4734c2ce3a3726b4d4.gradio.live) will last for up to one week
 
 # Authors
-Maya Ballolla
-Mame Saye Drame
-Autumn Meyers
-Samskruthi Nellutla
-Adelisa Pelinkovic
+- Maya Ballolla
+- Mame Saye Drame
+- Autumn Meyers
+- Samskruthi Nellutla
+- Adelisa Pelinkovic
 
 # Aknowledgements
-Dr. Volkan Atalay
-Similar Conceptual Agent: https://www.supercook.com/#/desktop
+- Dr. Volkan Atalay
+- Similar Conceptual Agent: https://www.supercook.com/#/desktop
