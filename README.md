@@ -16,4 +16,5 @@ Our recipe agent aims to generate 3 recipes based on ingredients input by a user
 
 # Acknowledgements
 - Dr. Volkan Atalay
+- Dataset Source: https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions?select=RAW_recipes.csv
 - Similar Conceptual Agent: https://www.supercook.com/#/desktop
